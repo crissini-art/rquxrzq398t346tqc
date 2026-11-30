@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>recipes</title>
+  <style>
+    :root { color-scheme: light; --bg:#f7f5f0; --paper:#fff; --ink:#24231f; --muted:#77736b; --line:#e7e2d9; --accent:#6d7f4f; --accent-soft:#edf2e4; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif; }
+    header { max-width:1100px; margin:auto; padding:32px 22px 18px; }
+    header h1 { margin:0; font-size:clamp(2rem,5vw,3rem); letter-spacing:-.04em; }
+    header p { margin:8px 0 0; color:var(--muted); }
+    main { max-width:1100px; margin:auto; padding:10px 22px 60px; }
+    .toolbar { display:flex; gap:12px; align-items:center; margin:14px 0 24px; }
+    input[type=search] { width:100%; max-width:460px; padding:12px 15px; border:1px solid var(--line); border-radius:12px; background:white; font:inherit; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:18px; }
+    .recipe-card { display:block; color:inherit; text-decoration:none; overflow:hidden; background:var(--paper); border:1px solid var(--line); border-radius:18px; transition:transform .15s, box-shadow .15s; }
+    .recipe-card:hover { transform:translateY(-3px); box-shadow:0 10px 26px #302b2012; }
+    .recipe-card img { display:block; width:100%; aspect-ratio:4/3; object-fit:cover; background:#ece8df; }
+    .recipe-card .no-image { display:grid; place-items:center; aspect-ratio:4/3; background:#e9e5db; color:#8d887d; font-size:2rem; }
+    .recipe-card h2 { margin:0; padding:16px 17px 18px; font-size:1.15rem; line-height:1.3; }
+    .status { padding:18px 0; color:var(--muted); }
+    .detail { max-width:800px; margin:auto; }
+    .back { display:inline-block; margin:0 0 20px; color:var(--accent); text-decoration:none; font-weight:650; }
+    .hero { width:100%; max-height:440px; object-fit:cover; border-radius:20px; background:#e9e5db; }
+    .detail h1 { margin:22px 0 8px; font-size:clamp(2rem,5vw,3rem); line-height:1.1; letter-spacing:-.04em; }
+    .description { color:var(--muted); margin:0 0 22px; }
+    .sources { display:flex; flex-wrap:wrap; gap:10px; margin:16px 0 26px; }
+    .sources a { color:var(--accent); overflow-wrap:anywhere; }
+    .detail-layout { display:grid; grid-template-columns:minmax(230px, .8fr) minmax(0,1.5fr); gap:28px; align-items:start; }
+    h2.section-title { margin:0 0 14px; font-size:1.35rem; }
+    .ingredient-group { margin:0 0 20px; }
+    .ingredient-group h3 { margin:0 0 8px; font-size:1rem; color:var(--muted); }
+    .ingredient-list { list-style:none; margin:0; padding:0; }
+    .ingredient { padding:8px 10px; margin:3px 0; border-radius:9px; transition:background .15s, box-shadow .15s; }
+    .ingredient.is-highlighted { background:var(--accent-soft); box-shadow:inset 3px 0 var(--accent); }
+    .amount { font-variant-numeric:tabular-nums; font-weight:650; margin-right:6px; white-space:nowrap; }
+    .step-group { margin:0 0 26px; }
+    .step-group h3 { margin:0 0 12px; font-size:1.05rem; }
+    .step { padding:14px 15px; margin:0 0 10px; border:1px solid var(--line); border-radius:13px; background:var(--paper); transition:border-color .15s, background .15s; }
+    .step:hover, .step:focus-within { border-color:#aab696; background:#fffefb; }
+    .step-title { font-weight:700; margin:0 0 6px; }
+    .step-uses { display:flex; flex-wrap:wrap; gap:6px; margin:0 0 9px; }
+    .ingredient-chip { border-radius:100px; padding:3px 9px; background:var(--accent-soft); color:#465536; font-size:.86rem; }
+    .step p { margin:0; white-space:pre-line; }
+    .error { border:1px solid #e6b6ad; background:#fff2ef; color:#8e3024; padding:14px; border-radius:12px; }
+    @media (max-width:700px) { .detail-layout { grid-template-columns:1fr; gap:24px; } main { padding-inline:16px; } header { padding-inline:16px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 id="page-title"></h1>
+    <p id="page-subtitle"></p>
+  </header>
+  <main id="app"><p class="status">Loading recipes …</p></main>
+
+  <script>
+    // Place your recipe data in the static folder next to this index.html.
+    const DATA_URL = "./static/recipes.json";
+    const app = document.querySelector("#app");
+    const pageTitle = document.querySelector("#page-title");
+    const pageSubtitle = document.querySelector("#page-subtitle");
+    let recipes = [];
+
+    const asArray = value => value == null ? [] : Array.isArray(value) ? value : [value];
+    const isGroup = item => item && Array.isArray(item.ingredients) || item && Array.isArray(item.steps);
+    const escapeHTML = value => String(value ?? "").replace(/[&<>"']/g, ch => ({
+      "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"
+    }[ch]));
+    const formatAmount = value => {
+      if (value == null || value === "") return "";
+      return Number.isInteger(Number(value)) ? String(Number(value)) : String(Number(value)).replace(".", ",");
+    };
+    const getImage = recipe => asArray(recipe.imgUrls).find(url => typeof url === "string" && url.trim()) || "";
+    const getSources = recipe => asArray(recipe.sourceUrls).filter(url => typeof url === "string" && url.trim());
+
+    // Flatten ingredients and retain group labels. Each ingredient gets a stable display key.
+    function flattenIngredients(raw) {
+      const result = [];
+      let index = 0;
+      for (const item of asArray(raw)) {
+        if (item && Array.isArray(item.ingredients)) {
+          result.push({ type:"group", header:item.header || "" });
+          for (const ingredient of item.ingredients) result.push(normalizeIngredient(ingredient, index++));
+        } else {
+          result.push(normalizeIngredient(item, index++));
+        }
+      }
+      return result;
+    }
+    function normalizeIngredient(item, index) {
+      if (!item) return { type:"ingredient", key:"ingredient-" + index, name:"", unit:"", id:null, amount:null, splits:null };
+      return {
+        type:"ingredient", key:"ingredient-" + index, name:item.name || "", unit:item.unit || "",
+        id:item.id || null, amount:item.amount ?? null,
+        splits:Array.isArray(item.splits) ? item.splits : null
+      };
+    }
+    function flattenSteps(raw) {
+      const result = [];
+      for (const item of asArray(raw)) {
+        if (item && Array.isArray(item.steps)) {
+          result.push({ type:"group", header:item.header || "" });
+          for (const step of item.steps) result.push({ type:"step", step });
+        } else result.push({ type:"step", step:item });
+      }
+      return result;
+    }
+    function allSimpleParts(ingredient) {
+      if (ingredient.splits) return ingredient.splits;
+      return ingredient.id ? [{ id:ingredient.id, name:ingredient.name, unit:ingredient.unit, amount:ingredient.amount }] : [];
+    }
+    function ingredientLabel(part, fallback) {
+      const name = part.name || fallback.name;
+      const amount = formatAmount(part.amount);
+      return (amount ? `<span class="amount">${escapeHTML(amount)} ${escapeHTML(part.unit || fallback.unit)}</span>` : "") + escapeHTML(name);
+    }
+    function renderIngredient(item) {
+      if (item.type === "group") return `<div class="ingredient-group"><h3>${escapeHTML(item.header)}</h3><ul class="ingredient-list">`;
+      const parts = item.splits || [];
+      let amount = item.amount;
+      if (parts.length) amount = parts.reduce((sum, part) => sum + (Number(part.amount) || 0), 0);
+      const amountText = amount == null ? "" : `<span class="amount">${escapeHTML(formatAmount(amount))} ${escapeHTML(item.unit)}</span>`;
+      const splitText = parts.length ? `<small style="display:block;color:var(--muted)">` + parts.map(part =>
+        `${escapeHTML(formatAmount(part.amount))} ${escapeHTML(part.unit || item.unit)}${part.name ? " " + escapeHTML(part.name) : ""}`
+      ).join(" · ") + `</small>` : "";
+      return `<li class="ingredient" data-ingredient-key="${escapeHTML(item.key)}">${amountText}${escapeHTML(item.name)}${splitText}</li>`;
+    }
+    function closeIngredientGroup(html, item) {
+      return item.type === "group" ? html + "</ul></div>" : html;
+    }
+    function buildIngredientHTML(items) {
+      let html = "";
+      let groupOpen = false;
+      for (const item of items) {
+        if (item.type === "group") {
+          if (groupOpen) html += "</ul></div>";
+          html += renderIngredient(item);
+          groupOpen = true;
+        } else {
+          if (!groupOpen) { html += '<div class="ingredient-group"><ul class="ingredient-list">'; groupOpen = true; }
+          html += renderIngredient(item);
+        }
+      }
+      if (groupOpen) html += "</ul></div>";
+      return html || '<p class="status">No ingredients have been added.</p>';
+    }
+    function ingredientPartsForRefs(ingredients, refs) {
+      const used = [];
+      const refSet = new Set(asArray(refs));
+      for (const ingredient of ingredients.filter(item => item.type === "ingredient")) {
+        for (const part of allSimpleParts(ingredient)) {
+          if (part.id && refSet.has(part.id)) {
+            used.push({ key:ingredient.key, part, fallback:ingredient });
+          }
+        }
+      }
+      return used;
+    }
+    function renderStep(stepItem, ingredients) {
+      const step = stepItem.step || {};
+      const used = ingredientPartsForRefs(ingredients, step.ingredientRef);
+      const chips = used.length ? `<div class="step-uses" aria-label="Ingredients for this step">${used.map(({part,fallback}) =>
+        `<span class="ingredient-chip">${ingredientLabel(part, fallback)}</span>`).join("")}</div>` : "";
+      const title = step.title ? `<div class="step-title">${escapeHTML(step.title)}</div>` : "";
+      const keys = [...new Set(used.map(item => item.key))].join(" ");
+      return `<article class="step" tabindex="0" data-ingredient-keys="${escapeHTML(keys)}">${title}${chips}<p>${escapeHTML(step.text || "")}</p></article>`;
+    }
+    function renderStepHTML(items, ingredients) {
+      let html = "";
+      let groupOpen = false;
+      for (const item of items) {
+        if (item.type === "group") {
+          if (groupOpen) html += "</section>";
+          html += `<section class="step-group"><h3>${escapeHTML(item.header)}</h3>`;
+          groupOpen = true;
+        } else {
+          html += renderStep(item, ingredients);
+        }
+      }
+      if (groupOpen) html += "</section>";
+      return html || '<p class="status">Keine Schritte hinterlegt.</p>';
+    }
+    function attachHighlighting() {
+      const ingredientNodes = [...document.querySelectorAll("[data-ingredient-key]")];
+      document.querySelectorAll(".step[data-ingredient-keys]").forEach(step => {
+        const keys = new Set(step.dataset.ingredientKeys.split(" ").filter(Boolean));
+        const highlight = active => ingredientNodes.forEach(node => node.classList.toggle("is-highlighted", active && keys.has(node.dataset.ingredientKey)));
+        step.addEventListener("mouseenter", () => highlight(true));
+        step.addEventListener("mouseleave", () => highlight(false));
+        step.addEventListener("focusin", () => highlight(true));
+        step.addEventListener("focusout", () => highlight(false));
+      });
+    }
+    function renderOverview() {
+      pageTitle.textContent = "My Recipes";
+      pageSubtitle.textContent = `${recipes.length} ${recipes.length === 1 ? "recipe" : "recipes"}`;
+      app.innerHTML = `
+        <div class="toolbar"><input id="search" type="search" placeholder="Recipe suchen …" aria-label="Recipe suchen"></div>
+        <div class="grid" id="recipe-grid"></div>
+        <p class="status" id="empty" hidden>Keine passenden Recipes gefunden.</p>`;
+      const grid = document.querySelector("#recipe-grid");
+      const empty = document.querySelector("#empty");
+      function update(query = "") {
+        const filtered = recipes.map((recipe,index) => ({recipe,index})).filter(({recipe}) =>
+          (recipe.title || "").toLowerCase().includes(query.toLowerCase()));
+        grid.innerHTML = filtered.map(({recipe,index}) => {
+          const image = getImage(recipe);
+          return `<a class="recipe-card" href="?recipe=${index}">
+            ${image ? `<img src="${escapeHTML(image)}" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'no-image',textContent:'🍲'}))">` : '<div class="no-image">🍲</div>'}
+            <h2>${escapeHTML(recipe.title || "Recipe ohne Titel")}</h2>
+          </a>`;
+        }).join("");
+        empty.hidden = filtered.length !== 0;
+      }
+      document.querySelector("#search").addEventListener("input", event => update(event.target.value));
+      update();
+    }
+    function renderDetail(index) {
+      const recipe = recipes[index];
+      if (!recipe) { app.innerHTML = '<p class="error">Dieses Recipe wurde nicht gefunden. <a href="./index.html">Back to overview</a></p>'; return; }
+      pageTitle.textContent = recipe.title || "Recipe";
+      pageSubtitle.textContent = "Recipe details";
+      const ingredients = flattenIngredients(recipe.ingredients);
+      const steps = flattenSteps(recipe.steps);
+      const image = getImage(recipe);
+      const sources = getSources(recipe);
+      app.innerHTML = `<article class="detail">
+        <a class="back" href="./index.html">← Alle Recipes</a>
+        ${image ? `<img class="hero" src="${escapeHTML(image)}" alt="${escapeHTML(recipe.title || "")}">` : ""}
+        <h1>${escapeHTML(recipe.title || "Recipe ohne Titel")}</h1>
+        ${recipe.description ? `<p class="description">${escapeHTML(recipe.description)}</p>` : ""}
+        ${sources.length ? `<div class="sources">${sources.map((url,i) => `<a href="${escapeHTML(url)}" target="_blank" rel="noopener noreferrer">Source${sources.length > 1 ? " " + (i+1) : ""} ↗</a>`).join("")}</div>` : ""}
+        <div class="detail-layout">
+          <section><h2 class="section-title">Ingredients</h2><div id="ingredients">${buildIngredientHTML(ingredients)}</div></section>
+          <section><h2 class="section-title">Instructions</h2><div id="steps">${renderStepHTML(steps, ingredients)}</div></section>
+        </div>
+      </article>`;
+      attachHighlighting();
+    }
+    async function init() {
+      try {
+        const response = await fetch(DATA_URL);
+        if (!response.ok) throw new Error(`Could not load recipes.json (HTTP ${response.status}).`);
+        const data = await response.json();
+        if (!Array.isArray(data)) throw new Error("Die JSON-Datei muss ein Array aus Recipesn enthalten.");
+        recipes = data;
+        const params = new URLSearchParams(location.search);
+        if (params.has("recipe")) renderDetail(Number(params.get("recipe")));
+        else renderOverview();
+      } catch (error) {
+        app.innerHTML = `<div class="error"><strong>Recipes could not be loaded.</strong><p>${escapeHTML(error.message)}</p><p>Place <code>recipes.json</code> in the folder <code>static</code> next to index.html and run the app using a local web server.</p></div>`;
+      }
+    }
+    init();
+  </script>
+</body>
+</html>
