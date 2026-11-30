@@ -769,5 +769,77 @@
       ]
     }
   ]
+},
+
+  {
+  "title": "Pimientos de Padrón – Spanische Bratpaprika",
+  "description": "Ein klassischer spanischer Tapas-Snack aus Galicien: kleine grüne Pimientos-de-Padrón-Paprika, die in heißem Olivenöl gebraten werden, bis ihre Haut Blasen wirft und leicht schrumpelig und goldbraun wird. Anschließend werden sie mit grobem Meersalz bestreut und sofort serviert. Typisch für diese Paprika ist, dass manche mild und andere überraschend scharf sind.",
+  "sourceUrls": "https://www.directoalpaladar.com/recetas-vegetarianas/como-freir-pimientos-padron-queden-su-punto",
+    "imgUrls": "https://content-cocina.lecturas.com/medio/2024/06/30/pimientos-de-padron_fbdc9e4c_240630205407_600x600.jpg",
+  "ingredients": [
+    {
+      "name": "Pimientos de Padrón",
+      "unit": "Stück",
+      "id": "padron-peppers",
+      "amount": 12
+    },
+    {
+      "name": "Natives Olivenöl extra",
+      "unit": "ml",
+      "id": "olive-oil",
+      "amount": 30
+    },
+    {
+      "name": "Meersalzflocken",
+      "unit": "nach Geschmack",
+      "id": "sea-salt",
+      "amount": 1
+    }
+  ],
+  "steps": [
+    {
+      "title": "Paprika vorbereiten",
+      "text": "Die Pimientos de Padrón gründlich unter fließendem Wasser waschen und anschließend sorgfältig trocknen. Größere Exemplare an mehreren Stellen vorsichtig mit der Spitze eines Messers einstechen, damit sie beim Braten nicht aufplatzen. Kleinere Paprika müssen nicht unbedingt eingestochen werden.",
+      "ingredientRef": [
+        "padron-peppers"
+      ]
+    },
+    {
+      "title": "Öl erhitzen",
+      "text": "Einen großzügigen Schuss Olivenöl in einer großen Pfanne bei mittlerer bis hoher Hitze erhitzen. Das Öl sollte heiß sein, aber nicht rauchen.",
+      "ingredientRef": [
+        "olive-oil"
+      ]
+    },
+    {
+      "title": "Paprika braten",
+      "text": "Die Pimientos de Padrón nebeneinander in die heiße Pfanne geben und einige Minuten braten. Die Pfanne möglichst mit einem Deckel abdecken, da die Paprika beim Braten stark spritzen können.",
+      "ingredientRef": [
+        "padron-peppers",
+        "olive-oil"
+      ]
+    },
+    {
+      "title": "Paprika wenden",
+      "text": "Nach etwa 2 Minuten die Paprika mit einer Zange wenden und auf der anderen Seite ebenfalls einige Minuten braten. Die Haut sollte zunehmend schrumpelig werden und stellenweise goldbraune, leicht gebräunte Blasen bilden. Die Paprika dürfen dabei unterschiedlich stark gebräunt sein.",
+      "ingredientRef": [
+        "padron-peppers"
+      ]
+    },
+    {
+      "title": "Abtropfen lassen und salzen",
+      "text": "Die fertig gebratenen Paprika aus der Pfanne nehmen und auf einen Teller mit zwei Lagen Küchenpapier legen. Kurz abtropfen lassen, damit überschüssiges Öl aufgenommen wird. Anschließend großzügig mit Meersalzflocken bestreuen.",
+      "ingredientRef": [
+        "padron-peppers",
+        "sea-salt",
+        "olive-oil"
+      ]
+    },
+    {
+      "title": "Servieren",
+      "text": "Die Pimientos de Padrón auf einer Servierplatte anrichten und möglichst sofort heiß servieren. Sie schmecken hervorragend als Tapas, als Beilage zu spanischer Tortilla, gegrilltem Fleisch oder gebratenem Fisch.",
+      "ingredientRef": []
+    }
+  ]
 }
 ]
