@@ -410,5 +410,128 @@
       "ingredientRef": []
     }
   ]
+},
+
+  {
+  "title": "Grüner Salat mit Orange, Avocado und roten Zwiebeln",
+  "description": "Ein frischer, fruchtiger Salat mit knackigen Blattsalaten, süßen Orangen, cremiger Avocado und roten Zwiebeln. Abgerundet wird er durch ein leichtes Dressing aus Limettensaft, Olivenöl und Rotweinessig sowie frischem Koriander. Ideal als leichte Beilage oder als sommerlicher Salat.",
+  "sourceUrls": "https://diabetesfoodhub.org/es/recipes/ensalada-verde-con-naranja-aguacate-y-cebolla",
+    "imgUrls": "https://thefitbowl.es/wp-content/uploads/Ensalada-de-naranjas-y-aguacate-1200x1800.jpeg",
+  "ingredients": [
+    {
+      "name": "Limettensaft",
+      "unit": "ml",
+      "id": "lime-juice",
+      "amount": 15
+    },
+    {
+      "name": "Olivenöl",
+      "unit": "ml",
+      "id": "olive-oil",
+      "amount": 15
+    },
+    {
+      "name": "Rotweinessig",
+      "unit": "ml",
+      "id": "red-wine-vinegar",
+      "amount": 5
+    },
+    {
+      "name": "Kalorienarmes Süßungsmittel",
+      "unit": "g",
+      "id": "sweetener",
+      "amount": 1
+    },
+    {
+      "name": "Salz",
+      "unit": "g",
+      "id": "salt",
+      "amount": 1
+    },
+    {
+      "name": "Schwarzer Pfeffer",
+      "unit": "g",
+      "id": "black-pepper",
+      "amount": 1
+    },
+    {
+      "name": "Orangen, mittelgroß",
+      "unit": "Stück",
+      "id": "oranges",
+      "amount": 2
+    },
+    {
+      "name": "Gemischte Blattsalate",
+      "unit": "g",
+      "id": "mixed-greens",
+      "amount": 120
+    },
+    {
+      "name": "Avocado, mittelgroß",
+      "unit": "Stück",
+      "id": "avocado",
+      "amount": 1
+    },
+    {
+      "name": "Rote Zwiebel, klein",
+      "unit": "Stück",
+      "id": "red-onion",
+      "amount": 0.25
+    },
+    {
+      "name": "Frischer Koriander, gehackt",
+      "unit": "g",
+      "id": "fresh-cilantro",
+      "amount": 30
+    }
+  ],
+  "steps": [
+    {
+      "title": "Dressing zubereiten",
+      "text": "In einer kleinen Schüssel Limettensaft, Olivenöl, Rotweinessig, kalorienarmes Süßungsmittel, Salz und schwarzen Pfeffer miteinander verquirlen, bis sich alles gut verbunden hat.",
+      "ingredientRef": [
+        "lime-juice",
+        "olive-oil",
+        "red-wine-vinegar",
+        "sweetener",
+        "salt",
+        "black-pepper"
+      ]
+    },
+    {
+      "title": "Orangen vorbereiten",
+      "text": "Die Orangen schälen und dabei auch die weiße Haut vollständig entfernen. Mit einem kleinen Messer die einzelnen Fruchtsegmente zwischen den Trennhäuten herausschneiden und anschließend jeweils in drei Stücke teilen. Die Orangenstücke in eine mittelgroße Salatschüssel geben.",
+      "ingredientRef": [
+        "oranges"
+      ]
+    },
+    {
+      "title": "Salat zusammenstellen",
+      "text": "Die gemischten Blattsalate, die gewürfelte Avocado und die fein geschnittene rote Zwiebel zu den Orangenstücken geben.",
+      "ingredientRef": [
+        "mixed-greens",
+        "avocado",
+        "red-onion",
+        "oranges"
+      ]
+    },
+    {
+      "title": "Salat anrichten",
+      "text": "Das vorbereitete Limettendressing gleichmäßig über den Salat träufeln und alles vorsichtig vermengen. Mit dem gehackten frischen Koriander bestreuen und sofort servieren.",
+      "ingredientRef": [
+        "lime-juice",
+        "olive-oil",
+        "red-wine-vinegar",
+        "sweetener",
+        "salt",
+        "black-pepper",
+        "mixed-greens",
+        "avocado",
+        "red-onion",
+        "oranges",
+        "fresh-cilantro"
+      ]
+    }
+  ]
 }
 ]
