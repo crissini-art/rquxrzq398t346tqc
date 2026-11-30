@@ -533,5 +533,241 @@
       ]
     }
   ]
+},
+
+  {
+  "title": "Patatas Bravas mit Salsa Brava und Knoblauch-Aioli",
+  "description": "Ein spanischer Tapas-Klassiker aus außen knusprigen und innen fluffig-weichen Kartoffelwürfeln, serviert mit einer rauchig-würzigen Salsa Brava und cremiger hausgemachter Knoblauch-Aioli. Die Kartoffeln werden zunächst kurz in leicht alkalischem Wasser vorgekocht, anschließend vollständig abgekühlt und in Olivenöl goldbraun ausgebacken. Die würzige Tomatensauce mit geräuchertem Paprikapulver und Chili bildet einen aromatischen Kontrast zur milden, zitronigen Knoblauch-Aioli.",
+  "sourceUrls": [
+    "https://www.themediterraneandish.com/patatas-bravas/",
+    "https://www.themediterraneandish.com/bravas-sauce/#wprm-recipe-container-56266",
+    "https://www.themediterraneandish.com/aioli/"
+  ],
+    "imgUrls": "https://images.themodernproper.com/production/posts/2019/Potatoes-Bravas-9.jpg",
+  "ingredients": [
+    {
+      "header": "Für die Kartoffeln",
+      "ingredients": [
+        {
+          "name": "Mehligkochende Kartoffeln",
+          "unit": "g",
+          "id": "potatoes",
+          "amount": 900
+        },
+        {
+          "name": "Natron",
+          "unit": "TL",
+          "id": "baking-soda",
+          "amount": 0.75
+        },
+        {
+          "name": "Natives Olivenöl extra oder neutrales Pflanzenöl zum Ausbacken",
+          "unit": "ml",
+          "id": "frying-oil",
+          "amount": 250
+        },
+        {
+          "name": "Salz",
+          "unit": "nach Geschmack",
+          "id": "potato-salt",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "header": "Für die Salsa Brava",
+      "ingredients": [
+        {
+          "name": "Natives Olivenöl extra",
+          "unit": "ml",
+          "id": "sauce-olive-oil",
+          "amount": 60
+        },
+        {
+          "name": "Knoblauchzehen, in Scheiben geschnitten",
+          "unit": "Stück",
+          "id": "sauce-garlic",
+          "amount": 2
+        },
+        {
+          "name": "Tomatenmark",
+          "unit": "EL",
+          "id": "tomato-paste",
+          "amount": 1
+        },
+        {
+          "name": "Geräuchertes Paprikapulver (Pimentón de la Vera)",
+          "unit": "TL",
+          "id": "smoked-paprika",
+          "amount": 2
+        },
+        {
+          "name": "Chiliflocken",
+          "unit": "TL",
+          "id": "chili-flakes",
+          "amount": 1
+        },
+        {
+          "name": "Speisestärke",
+          "unit": "EL",
+          "id": "cornstarch",
+          "amount": 1
+        },
+        {
+          "name": "Gemüsebrühe",
+          "unit": "ml",
+          "id": "vegetable-broth",
+          "amount": 240
+        },
+        {
+          "name": "Rotweinessig oder Sherryessig",
+          "unit": "TL",
+          "id": "red-wine-vinegar",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "header": "Für die Knoblauch-Aioli",
+      "ingredients": [
+        {
+          "name": "Knoblauchzehen",
+          "unit": "Stück",
+          "id": "aioli-garlic",
+          "amount": 2
+        },
+        {
+          "name": "Eigelb",
+          "unit": "Stück",
+          "id": "egg-yolk",
+          "amount": 1
+        },
+        {
+          "name": "Natives Olivenöl extra",
+          "unit": "ml",
+          "id": "aioli-olive-oil",
+          "amount": 120
+        },
+        {
+          "name": "Zitronensaft, frisch gepresst",
+          "unit": "TL",
+          "id": "lemon-juice",
+          "amount": 1
+        },
+        {
+          "name": "Salz",
+          "unit": "TL",
+          "id": "aioli-salt",
+          "amount": 0.25
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Kartoffeln vorbereiten",
+      "text": "Die Kartoffeln schälen und in gleichmäßige Würfel von etwa 4–5 cm schneiden. Einen mittelgroßen Topf mit Wasser zum Kochen bringen.",
+      "ingredientRef": [
+        "potatoes"
+      ]
+    },
+    {
+      "title": "Kartoffeln vorkochen",
+      "text": "Sobald das Wasser kocht, das Natron hinzufügen. Vorsichtig die Kartoffelwürfel hineingeben und etwa 1–2 Minuten sprudelnd kochen lassen. Anschließend sofort in ein Sieb abgießen und gut abtropfen lassen.",
+      "ingredientRef": [
+        "potatoes",
+        "baking-soda"
+      ]
+    },
+    {
+      "title": "Kartoffeln würzen und abkühlen lassen",
+      "text": "Die Kartoffeln auf einem großen Backblech verteilen, großzügig mit Salz würzen und vorsichtig vermengen. Anschließend in einer einzelnen Schicht vollständig abkühlen und trocknen lassen. Für besonders knusprige Kartoffeln können sie auch für mindestens 30 Minuten in den Kühlschrank gestellt werden.",
+      "ingredientRef": [
+        "potatoes",
+        "potato-salt"
+      ]
+    },
+    {
+      "title": "Knoblauch für die Salsa Brava vorbereiten",
+      "text": "Die Knoblauchzehen schälen und in dünne Scheiben schneiden.",
+      "ingredientRef": [
+        "sauce-garlic"
+      ]
+    },
+    {
+      "title": "Olivenöl aromatisieren",
+      "text": "Das Olivenöl in einem kleinen Topf bei mittlerer Hitze erwärmen. Die Knoblauchscheiben hineingeben und unter gelegentlichem Rühren einige Minuten sanft braten, bis sie goldgelb sind und das Öl aromatisiert ist. Den Knoblauch mit einer Schaumkelle herausnehmen und entfernen.",
+      "ingredientRef": [
+        "sauce-olive-oil",
+        "sauce-garlic"
+      ]
+    },
+    {
+      "title": "Salsa Brava zubereiten",
+      "text": "Die Hitze reduzieren. Tomatenmark, geräuchertes Paprikapulver, Chiliflocken und Speisestärke in das aromatisierte Olivenöl geben und gründlich verrühren. Die Gemüsebrühe langsam unter ständigem Rühren hinzufügen, damit keine Klümpchen entstehen. Die Sauce etwa 10 Minuten sanft köcheln lassen, bis sie glatt und leicht cremig eingedickt ist. Zum Schluss den Rotweinessig unterrühren. Die fertige Salsa Brava vom Herd nehmen und beiseitestellen.",
+      "ingredientRef": [
+        "tomato-paste",
+        "smoked-paprika",
+        "chili-flakes",
+        "cornstarch",
+        "vegetable-broth",
+        "red-wine-vinegar",
+        "sauce-olive-oil"
+      ]
+    },
+    {
+      "title": "Knoblauch-Aioli vorbereiten",
+      "text": "Die Knoblauchzehen schälen und mit einer feinen Reibe direkt in eine mittelgroße Schüssel reiben. Eigelb und Salz hinzufügen und alles mit einem Schneebesen verrühren.",
+      "ingredientRef": [
+        "aioli-garlic",
+        "egg-yolk",
+        "aioli-salt"
+      ]
+    },
+    {
+      "title": "Aioli emulgieren",
+      "text": "Das Olivenöl zunächst tropfenweise unter ständigem, kräftigem Rühren zur Eigelb-Knoblauch-Mischung geben. Sobald die Masse beginnt, dick und cremig zu werden, das restliche Öl langsam in einem dünnen Strahl hinzufügen. Dabei kontinuierlich weiterschlagen, bis eine dicke, gleichmäßige Aioli entsteht. Zum Schluss den Zitronensaft einrühren und nach Geschmack abschmecken. Bis zum Servieren abgedeckt im Kühlschrank aufbewahren.",
+      "ingredientRef": [
+        "aioli-olive-oil",
+        "egg-yolk",
+        "aioli-garlic",
+        "aioli-salt",
+        "lemon-juice"
+      ]
+    },
+    {
+      "title": "Kartoffeln goldbraun ausbacken",
+      "text": "Das Öl in einer großen, tiefen Pfanne bei mittlerer bis hoher Hitze erhitzen. Sobald das Öl heiß ist und um ein hineingegebenes Kartoffelstück kleine Bläschen entstehen, die Kartoffeln portionsweise hineingeben. Die Pfanne nicht überfüllen. Die Kartoffeln unter gelegentlichem Wenden etwa 20–25 Minuten ausbacken, bis sie rundherum goldbraun und knusprig sowie innen weich sind.",
+      "ingredientRef": [
+        "potatoes",
+        "frying-oil"
+      ]
+    },
+    {
+      "title": "Kartoffeln abtropfen lassen",
+      "text": "Die fertigen Kartoffeln mit einer Schaumkelle aus dem Öl nehmen und auf Küchenpapier abtropfen lassen. Sofort mit etwas zusätzlichem Salz würzen.",
+      "ingredientRef": [
+        "potatoes",
+        "potato-salt",
+        "frying-oil"
+      ]
+    },
+    {
+      "title": "Patatas Bravas anrichten",
+      "text": "Die heißen, knusprigen Kartoffeln auf einer großen Servierplatte verteilen. Großzügig mit der warmen Salsa Brava beträufeln und anschließend Kleckse der Knoblauch-Aioli darübergeben. Alternativ beide Saucen separat in kleinen Schälchen servieren. Sofort heiß genießen.",
+      "ingredientRef": [
+        "potatoes",
+        "tomato-paste",
+        "smoked-paprika",
+        "chili-flakes",
+        "vegetable-broth",
+        "red-wine-vinegar",
+        "egg-yolk",
+        "aioli-garlic",
+        "aioli-olive-oil",
+        "lemon-juice"
+      ]
+    }
+  ]
 }
 ]
