@@ -1,0 +1,75 @@
+[
+{
+  "title": "Pan con Tomate – Spanisches Tomatenbrot",
+  "description": "Ein klassischer spanischer Frühstücksklassiker und eine beliebte mediterrane Tapa. Geröstetes Brot wird mit Knoblauch eingerieben, mit frisch geriebenen Tomaten bestrichen und mit nativem Olivenöl extra sowie einer Prise Salz verfeinert. Einfach, aromatisch und in nur 5 Minuten zubereitet.",
+  "sourceUrls": "https://www.tastymediterraneo.com/es/pan-con-tomate/",
+  "imgUrls": "https://www.shbarcelona.com/blog/wp-content/uploads/es/2013/01/Ewan-Munro.jpg",
+  "ingredients": [
+    {
+      "name": "Brotscheiben",
+      "unit": "Scheiben",
+      "id": "bread",
+      "amount": 8
+    },
+    {
+      "name": "Tomaten",
+      "unit": "Stück",
+      "id": "tomatoes",
+      "amount": 3
+    },
+    {
+      "name": "Knoblauchzehe",
+      "unit": "Stück",
+      "id": "garlic",
+      "amount": 1
+    },
+    {
+      "name": "Natives Olivenöl extra",
+      "unit": "TL",
+      "id": "olive-oil",
+      "amount": 4
+    },
+    {
+      "name": "Salz",
+      "unit": "Prise",
+      "id": "salt",
+      "amount": 4
+    }
+  ],
+  "steps": [
+    {
+      "title": "Tomaten vorbereiten",
+      "text": "Die Tomaten gründlich waschen, halbieren und vorsichtig mit einer Reibe fein reiben.",
+      "ingredientRef": [
+        "tomatoes"
+      ]
+    },
+    {
+      "title": "Brot rösten",
+      "text": "Die Brotscheiben im Toaster, auf dem Grill oder im Backofen goldbraun und knusprig rösten.",
+      "ingredientRef": [
+        "bread"
+      ]
+    },
+    {
+      "title": "Brot mit Knoblauch einreiben",
+      "text": "Die Knoblauchzehe schälen, halbieren und mit der Schnittfläche über die noch warmen, gerösteten Brotscheiben reiben.",
+      "ingredientRef": [
+        "garlic",
+        "bread"
+      ]
+    },
+    {
+      "title": "Tomatenbrot fertigstellen",
+      "text": "Das geriebene Tomatenfruchtfleisch gleichmäßig auf den Brotscheiben verteilen. Jede Scheibe mit einer Prise Salz würzen und mit jeweils einem halben Teelöffel nativem Olivenöl extra beträufeln. Sofort servieren.",
+      "ingredientRef": [
+        "tomatoes",
+        "salt",
+        "olive-oil",
+        "bread"
+      ]
+    }
+  ]
+},
+  
+]
