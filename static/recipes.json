@@ -1051,5 +1051,138 @@
       "ingredientRef": []
     }
   ]
+},
+
+  {
+  "title": "Vanille-Crème-Brûlée",
+  "description": "Ein französischer Dessertklassiker mit einer samtig-cremigen Vanille-Eiercreme und einer hauchdünnen, knackigen Karamellkruste. Die Creme wird mit echter Vanilleschote aromatisiert und schonend im Wasserbad im Ofen gegart. Vor dem Servieren wird die Oberfläche mit Zucker bestreut und mit einem Küchenbrenner goldbraun karamellisiert.",
+  "sourceUrls": "https://www.vanillabeancuisine.com/vanilla-bean-creme-brulee/",
+  "ingredients": [
+    {
+      "name": "Schlagsahne (mindestens 30 % Fett)",
+      "unit": "ml",
+      "id": "heavy-cream",
+      "amount": 480
+    },
+    {
+      "name": "Vollmilch",
+      "unit": "ml",
+      "id": "whole-milk",
+      "amount": 120
+    },
+    {
+      "name": "Zucker",
+      "unit": "g",
+      "id": "sugar",
+      "amount": 115
+    },
+    {
+      "name": "Vanilleschote",
+      "unit": "Stück",
+      "id": "vanilla-bean",
+      "amount": 1
+    },
+    {
+      "name": "Eigelb",
+      "unit": "Stück",
+      "id": "egg-yolks",
+      "amount": 5
+    },
+    {
+      "name": "Grobes koscheres Salz",
+      "unit": "TL",
+      "id": "kosher-salt",
+      "amount": 0.25
+    },
+    {
+      "name": "Zucker für die Karamellkruste",
+      "unit": "TL",
+      "id": "topping-sugar",
+      "amount": 12
+    }
+  ],
+  "steps": [
+    {
+      "title": "Backofen vorbereiten",
+      "text": "Den Backofen auf 160 °C Ober-/Unterhitze vorheizen. Sechs ofenfeste Förmchen mit jeweils etwa 120 ml Fassungsvermögen bereitstellen und in eine größere, tiefe Auflaufform stellen.",
+      "ingredientRef": []
+    },
+    {
+      "title": "Vanille vorbereiten",
+      "text": "Die Vanilleschote längs aufschneiden und das Mark mit einem kleinen Messer herauskratzen.",
+      "ingredientRef": [
+        "vanilla-bean"
+      ]
+    },
+    {
+      "title": "Sahne und Milch erhitzen",
+      "text": "Sahne und Vollmilch in einen Topf geben. Den Zucker, das herausgekratzte Vanillemark und die ausgekratzte Vanilleschote hinzufügen. Bei mittlerer Hitze unter regelmäßigem Rühren erwärmen, bis sich der Zucker vollständig aufgelöst hat und die Flüssigkeit leicht zu dampfen beginnt. Sobald sich am Rand kleine Bläschen bilden, den Topf vom Herd nehmen. Die Mischung etwa 2 Minuten abkühlen lassen.",
+      "ingredientRef": [
+        "heavy-cream",
+        "whole-milk",
+        "sugar",
+        "vanilla-bean"
+      ]
+    },
+    {
+      "title": "Eigelb verquirlen",
+      "text": "Die Eigelbe in einen großen Messbecher oder eine Schüssel mit Ausgießer geben und mit einem Schneebesen glatt verrühren. Nicht zu schaumig schlagen.",
+      "ingredientRef": [
+        "egg-yolks"
+      ]
+    },
+    {
+      "title": "Eigelb temperieren",
+      "text": "Zunächst eine kleine Menge der warmen Sahnemischung unter ständigem Rühren langsam zu den Eigelben geben. Anschließend die restliche Sahnemischung nach und nach unter ständigem Rühren hinzufügen. Dadurch werden die Eigelbe langsam erwärmt und gerinnen nicht.",
+      "ingredientRef": [
+        "heavy-cream",
+        "whole-milk",
+        "egg-yolks",
+        "sugar",
+        "vanilla-bean"
+      ]
+    },
+    {
+      "title": "Creme abschmecken und abseihen",
+      "text": "Das Salz unter die Creme rühren. Falls sich an der Oberfläche Schaum gebildet hat, diesen vorsichtig abschöpfen. Für eine besonders glatte Konsistenz kann die Mischung zusätzlich durch ein feines Sieb gegossen werden.",
+      "ingredientRef": [
+        "kosher-salt"
+      ]
+    },
+    {
+      "title": "Förmchen füllen",
+      "text": "Die Vanillecreme gleichmäßig auf die sechs Förmchen verteilen. Die Förmchen sollten ungefähr bis zum Rand gefüllt sein. Anschließend die Auflaufform vorsichtig auf die mittlere Schiene des vorgeheizten Backofens stellen.",
+      "ingredientRef": []
+    },
+    {
+      "title": "Im Wasserbad backen",
+      "text": "Wasser im Wasserkocher erhitzen. Das sehr heiße Wasser vorsichtig in die Auflaufform gießen, bis die Förmchen etwa zu drei Vierteln im Wasser stehen. Die Crème Brûlée etwa 30–35 Minuten backen, bis die Creme am Rand gestockt ist, in der Mitte beim leichten Bewegen aber noch etwas wackelt.",
+      "ingredientRef": []
+    },
+    {
+      "title": "Abkühlen und kalt stellen",
+      "text": "Die Auflaufform vorsichtig aus dem Ofen nehmen. Die Förmchen aus dem Wasserbad heben und auf einem Kuchengitter auf Raumtemperatur abkühlen lassen. Anschließend abdecken und mindestens 3 Stunden, idealerweise über Nacht, im Kühlschrank fest werden lassen. Die Creme kann bis zu 3 Tage im Voraus vorbereitet werden.",
+      "ingredientRef": []
+    },
+    {
+      "title": "Zuckerkruste vorbereiten",
+      "text": "Unmittelbar vor dem Servieren die Förmchen aus dem Kühlschrank nehmen. Die Oberfläche jeder Portion gleichmäßig mit etwa 2 Teelöffeln Zucker bestreuen. Der Zucker sollte die gesamte Cremeoberfläche möglichst vollständig bedecken.",
+      "ingredientRef": [
+        "topping-sugar"
+      ]
+    },
+    {
+      "title": "Zucker karamellisieren",
+      "text": "Die Zuckeroberfläche mit einem Küchenbrenner gleichmäßig karamellisieren. Dabei den Brenner in kreisenden Bewegungen über die Oberfläche führen, bis der Zucker geschmolzen ist und eine goldbraune, knusprige Kruste bildet. Die Förmchen kurz stehen lassen, damit die Karamellschicht aushärtet.",
+      "ingredientRef": [
+        "topping-sugar"
+      ]
+    },
+    {
+      "title": "Servieren",
+      "text": "Die Crème Brûlée direkt nach dem Karamellisieren servieren, damit die Zuckerkruste schön knusprig bleibt und beim Durchbrechen mit dem Löffel knackig zerbricht.",
+      "ingredientRef": []
+    }
+  ]
 }
 ]
