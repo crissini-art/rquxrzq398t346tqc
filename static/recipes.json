@@ -841,5 +841,215 @@
       "ingredientRef": []
     }
   ]
+},
+
+  {
+  "title": "Spanische Kroketten mit Räuchertofu",
+  "description": "Knusprige spanische Kroketten mit einer besonders cremigen Béchamelfüllung und würzigem Räuchertofu. Inspiriert von den klassischen Croquetas de Jamón, wird der Serranoschinken durch fein gewürfelten, goldbraun angebratenen Räuchertofu ersetzt. Eine Prise geräuchertes Paprikapulver sorgt für zusätzliches Aroma. Außen goldbraun und knusprig, innen wunderbar cremig – perfekt als spanische Tapa oder Vorspeise.",
+  "sourceUrls": "https://www.laylita.com/recetas/croquetas-de-jamon/",
+    "imgUrls": "https://www.196flavors.com/wp-content/uploads/2021/10/croquetas-de-pollo-2fp.jpg",
+  "ingredients": [
+    {
+      "header": "Für die Béchamelfüllung",
+      "ingredients": [
+        {
+          "name": "Milch",
+          "unit": "ml",
+          "id": "milk",
+          "amount": 830
+        },
+        {
+          "name": "Räuchertofu",
+          "unit": "g",
+          "id": "smoked-tofu",
+          "amount": 200
+        },
+        {
+          "name": "Weiße Zwiebel, fein gehackt",
+          "unit": "g",
+          "id": "onion",
+          "amount": 150
+        },
+        {
+          "name": "Butter",
+          "unit": "g",
+          "id": "butter",
+          "amount": 115
+        },
+        {
+          "name": "Weizenmehl",
+          "unit": "g",
+          "id": "flour",
+          "amount": 125
+        },
+        {
+          "name": "Olivenöl",
+          "unit": "EL",
+          "id": "olive-oil",
+          "amount": 1
+        },
+        {
+          "name": "Geräuchertes Paprikapulver",
+          "unit": "TL",
+          "id": "smoked-paprika",
+          "amount": 0.5
+        },
+        {
+          "name": "Muskatnuss, gemahlen",
+          "unit": "Prise",
+          "id": "nutmeg",
+          "amount": 1
+        },
+        {
+          "name": "Schwarzer Pfeffer",
+          "unit": "nach Geschmack",
+          "id": "black-pepper",
+          "amount": 1
+        },
+        {
+          "name": "Salz",
+          "unit": "nach Geschmack",
+          "id": "salt",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "header": "Zum Panieren",
+      "ingredients": [
+        {
+          "name": "Weizenmehl",
+          "unit": "g",
+          "id": "coating-flour",
+          "amount": 60
+        },
+        {
+          "name": "Paniermehl",
+          "unit": "g",
+          "id": "breadcrumbs",
+          "amount": 60
+        },
+        {
+          "name": "Ei, groß",
+          "unit": "Stück",
+          "id": "egg",
+          "amount": 1
+        },
+        {
+          "name": "Salz",
+          "unit": "Prise",
+          "id": "coating-salt",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "header": "Zum Frittieren",
+      "ingredients": [
+        {
+          "name": "Neutrales Pflanzenöl",
+          "unit": "ml",
+          "id": "frying-oil",
+          "amount": 500
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Räuchertofu vorbereiten",
+      "text": "Den Räuchertofu mit Küchenpapier trocken tupfen und in sehr kleine Würfel schneiden. Je feiner die Würfel sind, desto gleichmäßiger verteilt sich der Tofu später in der Béchamel.",
+      "ingredientRef": [
+        "smoked-tofu"
+      ]
+    },
+    {
+      "title": "Räuchertofu anbraten",
+      "text": "Das Olivenöl in einer beschichteten Pfanne erhitzen. Die Tofuwürfel hineingeben und bei mittlerer bis hoher Hitze einige Minuten goldbraun und leicht knusprig anbraten. Das geräucherte Paprikapulver hinzufügen, kurz mitbraten und den Tofu anschließend beiseitestellen.",
+      "ingredientRef": [
+        "smoked-tofu",
+        "olive-oil",
+        "smoked-paprika"
+      ]
+    },
+    {
+      "title": "Zwiebeln anschwitzen",
+      "text": "Die Butter in einem großen beschichteten Topf bei mittlerer Hitze schmelzen. Die fein gehackte Zwiebel hinzufügen und unter gelegentlichem Rühren glasig und weich dünsten. Sie sollte leicht goldgelb werden, aber nicht zu dunkel braten.",
+      "ingredientRef": [
+        "butter",
+        "onion"
+      ]
+    },
+    {
+      "title": "Mehlschwitze zubereiten",
+      "text": "Das Mehl durch ein Sieb zu den Zwiebeln geben und unter ständigem Rühren einarbeiten. Die Masse einige Minuten bei niedriger bis mittlerer Hitze anschwitzen, bis eine gleichmäßige, dicke Paste entsteht. Dabei darauf achten, dass das Mehl nicht am Topfboden anbrennt.",
+      "ingredientRef": [
+        "flour",
+        "onion",
+        "butter"
+      ]
+    },
+    {
+      "title": "Béchamel herstellen",
+      "text": "Die Milch nach und nach unter ständigem Rühren mit einem Schneebesen hinzufügen. Zunächst nur kleine Mengen einarbeiten, damit keine Klümpchen entstehen. Sobald die gesamte Milch hinzugegeben wurde, die Mischung bei mittlerer bis niedriger Hitze unter regelmäßigem Rühren weiterköcheln lassen, bis eine sehr dicke, glatte und cremige Béchamel entsteht.",
+      "ingredientRef": [
+        "milk",
+        "flour",
+        "butter"
+      ]
+    },
+    {
+      "title": "Füllung verfeinern",
+      "text": "Den angebratenen Räuchertofu unter die Béchamel rühren. Mit Muskatnuss, schwarzem Pfeffer und bei Bedarf etwas Salz abschmecken. Die Masse unter ständigem Rühren weitergaren, bis sie sich deutlich vom Topfboden und den Seiten löst und eine sehr feste, formbare Konsistenz erreicht hat.",
+      "ingredientRef": [
+        "smoked-tofu",
+        "nutmeg",
+        "black-pepper",
+        "salt"
+      ]
+    },
+    {
+      "title": "Krokettenmasse abkühlen lassen",
+      "text": "Die heiße Masse in eine flache Glas- oder Keramikschale geben und gleichmäßig verstreichen. Frischhaltefolie direkt auf die Oberfläche legen, damit sich keine Haut bildet. Vollständig abkühlen lassen und anschließend mindestens 3 Stunden, idealerweise über Nacht, im Kühlschrank fest werden lassen.",
+      "ingredientRef": []
+    },
+    {
+      "title": "Kroketten formen",
+      "text": "Die vollständig gekühlte Masse aus dem Kühlschrank nehmen. Mit einem Löffel gleich große Portionen abstechen und mit leicht angefeuchteten oder bemehlten Händen zu länglichen oder runden Kroketten formen. Es sollten etwa 16–18 Stück entstehen.",
+      "ingredientRef": []
+    },
+    {
+      "title": "Panierstation vorbereiten",
+      "text": "Drei flache Teller bereitstellen. Auf den ersten Teller das Mehl mit einer Prise Salz geben. Auf dem zweiten Teller das Ei verquirlen und ebenfalls leicht salzen. Auf den dritten Teller das Paniermehl geben und gleichmäßig verteilen.",
+      "ingredientRef": [
+        "coating-flour",
+        "egg",
+        "breadcrumbs",
+        "coating-salt"
+      ]
+    },
+    {
+      "title": "Kroketten panieren",
+      "text": "Jede Krokette zuerst vollständig im Mehl wenden und überschüssiges Mehl leicht abschütteln. Anschließend durch das verquirlte Ei ziehen und zum Schluss großzügig mit Paniermehl bedecken. Darauf achten, dass keine unbedeckten Stellen oder Risse entstehen, damit die Füllung beim Frittieren nicht austritt.",
+      "ingredientRef": [
+        "coating-flour",
+        "egg",
+        "breadcrumbs",
+        "coating-salt"
+      ]
+    },
+    {
+      "title": "Kroketten frittieren",
+      "text": "Das Pflanzenöl in einem kleinen, hohen Topf auf etwa 175–180 °C erhitzen. Die Kroketten portionsweise, jeweils nur 3–4 Stück, vorsichtig hineingeben. Etwa 3 Minuten frittieren, bis sie rundherum goldbraun und knusprig sind. Nicht zu viele Kroketten gleichzeitig frittieren, damit die Öltemperatur stabil bleibt.",
+      "ingredientRef": [
+        "frying-oil"
+      ]
+    },
+    {
+      "title": "Abtropfen lassen und servieren",
+      "text": "Die fertigen Kroketten mit einer Schaumkelle aus dem Öl nehmen und auf Küchenpapier abtropfen lassen. Einige Minuten ruhen lassen und anschließend noch warm servieren. Sie schmecken hervorragend mit Aioli, einer würzigen Tomatensauce oder einem frischen grünen Salat.",
+      "ingredientRef": []
+    }
+  ]
 }
 ]
