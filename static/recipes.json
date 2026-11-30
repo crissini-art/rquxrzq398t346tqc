@@ -76,6 +76,7 @@
   "title": "Spanische Tortilla de Patatas",
   "description": "Ein spanischer Klassiker: eine saftige Kartoffel-Tortilla mit karamellisierten Zwiebeln und Eiern. Die Kartoffeln und Zwiebeln werden langsam in Olivenöl gegart, anschließend mit verquirlten Eiern vermischt und in der Pfanne goldbraun gebraten. Traditionell wird die Tortilla innen noch leicht cremig serviert.",
   "sourceUrls": "https://lacaranola.com/tortilla-de-patatas-espanola/",
+  "imgUrls": "https://spanishsabores.com/wp-content/uploads/2023/07/Tortilla-de-Patatas-Featured.jpg",
   "ingredients": [
     {
       "name": "Kartoffeln, mittelgroß",
@@ -194,6 +195,218 @@
     {
       "title": "Servieren",
       "text": "Die fertige Tortilla vorsichtig aus der Pfanne nehmen, auf einen großen Teller geben und warm servieren. Traditionell schmeckt sie besonders gut, wenn sie innen noch leicht cremig und nicht vollständig durchgegart ist.",
+      "ingredientRef": []
+    }
+  ]
+},
+
+  {
+  "title": "Spanische Hackbällchen in Tomatensauce",
+  "description": "Saftige spanische Hackbällchen in einer aromatischen, hausgemachten Tomatensauce mit Knoblauch, Zwiebeln, Oregano und Lorbeer. Die Hackbällchen werden zunächst goldbraun angebraten und anschließend kurz in der Tomatensauce fertig gegart. Dazu passen Kartoffelpüree, Reis, Pasta oder frisches Brot.",
+  "sourceUrls": "https://es.cravingsjournal.com/albondigas-en-salsa-de-tomate-2/",
+    "imgUrls":"https://i.ibb.co/Z6yqtZP4/image.png",
+  "ingredients": [
+    {
+      "header": "Für die Tomatensauce",
+      "ingredients": [
+        {
+          "name": "Olivenöl",
+          "unit": "EL",
+          "id": "sauce-olive-oil",
+          "amount": 1
+        },
+        {
+          "name": "Weiße Zwiebel, mittelgroß",
+          "unit": "Stück",
+          "id": "sauce-onion",
+          "amount": 0.5
+        },
+        {
+          "name": "Knoblauchzehen",
+          "unit": "Stück",
+          "id": "sauce-garlic",
+          "amount": 2
+        },
+        {
+          "name": "Gehackte Tomaten aus der Dose inklusive Saft",
+          "unit": "g",
+          "id": "canned-tomatoes",
+          "amount": 800
+        },
+        {
+          "name": "Getrockneter Oregano",
+          "unit": "TL",
+          "id": "oregano",
+          "amount": 1
+        },
+        {
+          "name": "Lorbeerblatt",
+          "unit": "Stück",
+          "id": "bay-leaf",
+          "amount": 1
+        },
+        {
+          "name": "Salz",
+          "unit": "nach Geschmack",
+          "id": "sauce-salt",
+          "amount": 1
+        },
+        {
+          "name": "Schwarzer Pfeffer",
+          "unit": "nach Geschmack",
+          "id": "sauce-pepper",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "header": "Für die Hackbällchen",
+      "ingredients": [
+        {
+          "name": "Olivenöl",
+          "unit": "EL",
+          "id": "meat-olive-oil",
+          "amount": 1
+        },
+        {
+          "name": "Weiße Zwiebel, mittelgroß",
+          "unit": "Stück",
+          "id": "meat-onion",
+          "amount": 0.5
+        },
+        {
+          "name": "Knoblauchzehen",
+          "unit": "Stück",
+          "id": "meat-garlic",
+          "amount": 2
+        },
+        {
+          "name": "Hackfleisch (ca. 10 % Fett)",
+          "unit": "g",
+          "id": "minced-meat",
+          "amount": 500
+        },
+        {
+          "name": "Semmelbrösel",
+          "unit": "g",
+          "id": "breadcrumbs",
+          "amount": 100
+        },
+        {
+          "name": "Ei",
+          "unit": "Stück",
+          "id": "egg",
+          "amount": 1
+        },
+        {
+          "name": "Salz",
+          "unit": "nach Geschmack",
+          "id": "meat-salt",
+          "amount": 1
+        },
+        {
+          "name": "Schwarzer Pfeffer",
+          "unit": "nach Geschmack",
+          "id": "meat-pepper",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "header": "Zum Anbraten der Hackbällchen",
+      "ingredients": [
+        {
+          "name": "Olivenöl",
+          "unit": "EL",
+          "id": "frying-oil",
+          "amount": 2
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Zwiebeln und Knoblauch vorbereiten",
+      "text": "Die beiden Zwiebelhälften und den Knoblauch für die Tomatensauce und die Hackbällchen fein hacken. Für eine einfachere Zubereitung können beide Zwiebeln gemeinsam in einer Pfanne angebraten werden.",
+      "ingredientRef": [
+        "sauce-onion",
+        "meat-onion",
+        "sauce-garlic",
+        "meat-garlic"
+      ]
+    },
+    {
+      "title": "Zwiebeln anbraten",
+      "text": "Einen Topf bei mittlerer Hitze erwärmen. Das Olivenöl hineingeben und beide Zwiebelhälften darin unter regelmäßigem Rühren etwa 8 Minuten glasig und weich dünsten, bis sie leicht süßlich duften.",
+      "ingredientRef": [
+        "sauce-olive-oil",
+        "sauce-onion",
+        "meat-onion"
+      ]
+    },
+    {
+      "title": "Knoblauch hinzufügen",
+      "text": "Den gesamten gehackten Knoblauch zu den Zwiebeln geben und unter ständigem Rühren etwa 1 Minute mitbraten. Anschließend die Hälfte der Zwiebel-Knoblauch-Mischung herausnehmen und für die Hackbällchen beiseitestellen.",
+      "ingredientRef": [
+        "sauce-garlic",
+        "meat-garlic",
+        "sauce-onion",
+        "meat-onion"
+      ]
+    },
+    {
+      "title": "Tomatensauce zubereiten",
+      "text": "Die gehackten Tomaten samt Saft, Oregano und Lorbeerblatt zur Zwiebel-Knoblauch-Mischung im Topf geben. Alles gut verrühren und bei mittlerer Hitze köcheln lassen, bis die Sauce etwas eingedickt ist. Anschließend mit Salz und Pfeffer abschmecken und beiseitestellen.",
+      "ingredientRef": [
+        "canned-tomatoes",
+        "oregano",
+        "bay-leaf",
+        "sauce-salt",
+        "sauce-pepper"
+      ]
+    },
+    {
+      "title": "Hackfleischmasse vorbereiten",
+      "text": "Das Hackfleisch mit den beiseitegestellten Zwiebeln und dem Knoblauch, den Semmelbröseln und dem Ei in eine große Schüssel geben. Mit Salz und Pfeffer würzen und alles gründlich vermengen, bis eine gleichmäßige Masse entsteht. Bei Bedarf kann eine kleine Menge der Masse in etwas Olivenöl angebraten und probiert werden, um die Würzung zu überprüfen.",
+      "ingredientRef": [
+        "minced-meat",
+        "meat-onion",
+        "meat-garlic",
+        "breadcrumbs",
+        "egg",
+        "meat-salt",
+        "meat-pepper"
+      ]
+    },
+    {
+      "title": "Hackbällchen formen und anbraten",
+      "text": "Aus der Hackfleischmasse gleichmäßige, mundgerechte Bällchen formen. Eine große Pfanne bei mittlerer Hitze erhitzen und das Olivenöl hineingeben. Die Hackbällchen portionsweise darin rundherum goldbraun anbraten. Jede Portion etwa 2–3 Minuten ruhen lassen, bevor die Bällchen gewendet werden. Mit der restlichen Masse ebenso verfahren.",
+      "ingredientRef": [
+        "minced-meat",
+        "meat-olive-oil",
+        "frying-oil",
+        "meat-onion",
+        "meat-garlic",
+        "breadcrumbs",
+        "egg"
+      ]
+    },
+    {
+      "title": "Hackbällchen in der Tomatensauce fertig garen",
+      "text": "Die angebratenen Hackbällchen in die Tomatensauce geben. Alles bei niedriger Hitze etwa 5 Minuten sanft köcheln lassen, bis die Hackbällchen vollständig durchgegart sind. Nicht wesentlich länger garen, damit sie saftig bleiben.",
+      "ingredientRef": [
+        "minced-meat",
+        "canned-tomatoes",
+        "oregano",
+        "bay-leaf",
+        "sauce-olive-oil",
+        "sauce-onion",
+        "sauce-garlic"
+      ]
+    },
+    {
+      "title": "Servieren",
+      "text": "Die Hackbällchen heiß servieren. Dazu passen Kartoffelpüree, Reis, Pasta oder frisches Brot.",
       "ingredientRef": []
     }
   ]
