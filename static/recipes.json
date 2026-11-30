@@ -71,5 +71,131 @@
     }
   ]
 },
-  
+
+{
+  "title": "Spanische Tortilla de Patatas",
+  "description": "Ein spanischer Klassiker: eine saftige Kartoffel-Tortilla mit karamellisierten Zwiebeln und Eiern. Die Kartoffeln und Zwiebeln werden langsam in Olivenöl gegart, anschließend mit verquirlten Eiern vermischt und in der Pfanne goldbraun gebraten. Traditionell wird die Tortilla innen noch leicht cremig serviert.",
+  "sourceUrls": "https://lacaranola.com/tortilla-de-patatas-espanola/",
+  "ingredients": [
+    {
+      "name": "Kartoffeln, mittelgroß",
+      "unit": "g",
+      "id": "potatoes",
+      "amount": 600
+    },
+    {
+      "name": "Zwiebel, groß",
+      "unit": "g",
+      "id": "onion",
+      "amount": 250
+    },
+    {
+      "name": "Eier, groß",
+      "unit": "Stück",
+      "id": "eggs",
+      "amount": 6
+    },
+    {
+      "name": "Olivenöl",
+      "unit": "ml",
+      "id": "olive-oil",
+      "amount": 500
+    },
+    {
+      "name": "Salz",
+      "unit": "nach Geschmack",
+      "id": "salt",
+      "amount": 1
+    }
+  ],
+  "steps": [
+    {
+      "title": "Kartoffeln vorbereiten",
+      "text": "Die Kartoffeln schälen, waschen und gründlich abtrocknen. Anschließend in mittelgroße, unregelmäßige, eher dünne Scheiben schneiden und in eine große Schüssel geben.",
+      "ingredientRef": [
+        "potatoes"
+      ]
+    },
+    {
+      "title": "Zwiebeln schneiden",
+      "text": "Die Zwiebel waschen, abtrocknen und halbieren. Anschließend in feine Streifen schneiden und zu den Kartoffeln geben.",
+      "ingredientRef": [
+        "onion",
+        "potatoes"
+      ]
+    },
+    {
+      "title": "Würzen",
+      "text": "Kartoffeln und Zwiebeln mit etwa einem Teelöffel Salz würzen und gut vermischen. Bei Bedarf kann später noch nachgesalzen werden.",
+      "ingredientRef": [
+        "potatoes",
+        "onion",
+        "salt"
+      ]
+    },
+    {
+      "title": "Kartoffeln und Zwiebeln garen",
+      "text": "Das Olivenöl bei niedriger bis mittlerer Hitze in einer beschichteten Pfanne mit etwa 25 cm Durchmesser erhitzen. Die Kartoffeln und Zwiebeln hineingeben und langsam weich garen. Die Zutaten sollen eher sanft im Öl garen als knusprig frittiert werden. In den letzten 5 Minuten die Hitze erhöhen, damit sie leicht goldbraun werden.",
+      "ingredientRef": [
+        "olive-oil",
+        "potatoes",
+        "onion"
+      ]
+    },
+    {
+      "title": "Eier verquirlen",
+      "text": "Währenddessen die Eier in einer großen Schüssel gründlich verquirlen.",
+      "ingredientRef": [
+        "eggs"
+      ]
+    },
+    {
+      "title": "Kartoffeln mit den Eiern vermischen",
+      "text": "Die gegarten Kartoffeln und Zwiebeln mit einer Schaumkelle aus dem Öl nehmen und gut abtropfen lassen. Anschließend zu den verquirlten Eiern geben. Mit Salz abschmecken und alles vorsichtig vermischen. Dabei dürfen die Kartoffeln ruhig etwas zerfallen.",
+      "ingredientRef": [
+        "potatoes",
+        "onion",
+        "eggs",
+        "salt"
+      ]
+    },
+    {
+      "title": "Pfanne vorbereiten",
+      "text": "Das überschüssige Olivenöl aus der Pfanne entfernen und nur etwa 2 Esslöffel darin zurücklassen. Das übrige Öl kann gefiltert und für ein anderes Gericht wiederverwendet werden.",
+      "ingredientRef": [
+        "olive-oil"
+      ]
+    },
+    {
+      "title": "Erste Seite braten",
+      "text": "Die Pfanne auf mittlere bis hohe Hitze erhitzen. Die Kartoffel-Ei-Mischung hineingeben und gleichmäßig verteilen. Etwa 2 Minuten braten, bis die Unterseite goldbraun wird.",
+      "ingredientRef": [
+        "potatoes",
+        "onion",
+        "eggs",
+        "olive-oil"
+      ]
+    },
+    {
+      "title": "Tortilla wenden",
+      "text": "Einen großen, flachen Teller oder einen passenden Pfannendeckel fest auf die Pfanne legen. Pfanne und Teller gut zusammenhalten und mit einer schnellen, entschlossenen Bewegung um 180 Grad drehen, sodass die Tortilla auf dem Teller liegt. Vorsicht: Pfanne und Öl sind sehr heiß. Die Hände mit einem Küchentuch schützen.",
+      "ingredientRef": []
+    },
+    {
+      "title": "Zweite Seite braten",
+      "text": "Die Pfanne wieder auf den Herd stellen. Die Tortilla vorsichtig vom Teller zurück in die Pfanne gleiten lassen. Etwa 1 Minute und 30 Sekunden weiterbraten, sodass auch die zweite Seite leicht goldbraun wird, während das Innere saftig bleibt.",
+      "ingredientRef": [
+        "potatoes",
+        "onion",
+        "eggs",
+        "olive-oil"
+      ]
+    },
+    {
+      "title": "Servieren",
+      "text": "Die fertige Tortilla vorsichtig aus der Pfanne nehmen, auf einen großen Teller geben und warm servieren. Traditionell schmeckt sie besonders gut, wenn sie innen noch leicht cremig und nicht vollständig durchgegart ist.",
+      "ingredientRef": []
+    }
+  ]
+}
 ]
